@@ -9,9 +9,9 @@ Inline header filters for [Filament](https://filamentphp.com/) tables. Attach an
 ## Requirements
 
 - PHP 8.2+
-- Filament v5.11.x
+- Filament v5.12.x
 
-The package replaces Filament's table view with a copy that adds the header filter row, so each release supports one Filament minor version. For Filament v5.10.x, use v3.x of this package. For Filament v4.x and earlier v5.x versions, use v2.x.
+The package replaces Filament's table view with a copy that adds the header filter row, so each release supports one Filament minor version. For Filament v5.11.x, use v4.x of this package. For Filament v5.10.x, use v3.x. For Filament v4.x and earlier v5.x versions, use v2.x.
 
 ## Installation
 
