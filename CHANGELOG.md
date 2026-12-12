@@ -2,7 +2,7 @@
 
 All notable changes to `filament-header-filters` will be documented in this file.
 
-## Unreleased
+## v5.0.0 - 2026-12-12
 
 ### Breaking
 - **Requires Filament v5.12.x** — Filament v5.12 removed its `filament-tables::index` Blade view and renders tables in PHP, but still renders a registered override of that view in its place. The table view copy is re-synced to the last version of Filament's view (the parent of filamentphp/filament@98c5f31305, which removed it), and the package requires `filament/filament: ~5.12.0`. Stay on v4.x for Filament v5.11.x.
@@ -10,6 +10,7 @@ All notable changes to `filament-header-filters` will be documented in this file
 ### Changed
 - **Table view picks up Filament's last Blade view changes** — Lazy tables load when scrolled into view and show `loadingPlaceholder()`, cells render through `Column::renderInTableCell()` (partially rendered editable columns), record actions mount with `mountAction()` and are skipped when the record has a URL, sort buttons are disabled while the table loads, group headers and summaries are list items, and the pagination receives the table's loading targets.
 - **The view test checks that Filament renders the copy** — With no stock view left to diff against, the test asserts that Filament detects the copy as an override of `filament-tables::index`.
+- **CI no longer tests Laravel 11** — Composer's security-advisory blocking refuses every `laravel/framework` 11.x release. The test jobs also skip Pint, whose PHP 8.2 releases are blocked the same way; it still runs in the code-style workflow.
 
 ## v4.0.0 - 2026-10-28
 
